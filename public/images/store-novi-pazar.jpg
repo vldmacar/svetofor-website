@@ -1,0 +1,19 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD100;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#E30613;stop-opacity:0.6" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="800" height="600" fill="url(#grad2)"/>
+  
+  <!-- Store icon -->
+  <rect x="250" y="150" width="300" height="250" fill="white" opacity="0.3" rx="10"/>
+  <rect x="280" y="180" width="240" height="40" fill="white" opacity="0.5" rx="5"/>
+  
+  <!-- Text -->
+  <text x="400" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="white">Нови Пазар</text>
+  <text x="400" y="470" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="white" opacity="0.9">Светофор продавница</text>
+</svg>
